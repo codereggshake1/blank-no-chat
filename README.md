@@ -1,1 +1,2 @@
-# blank-no-chat
+# Configs
+This template automatically disables Copilot.
